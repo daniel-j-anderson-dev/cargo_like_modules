@@ -1,0 +1,7 @@
+.{
+    .name = .min_example,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.15.1",
+    .paths = .{""},
+    .fingerprint = 0x3612bad45ea8ee4d,
+}
